@@ -141,12 +141,7 @@ fn delete_all_workflow_runs(
         page += 1;
     }
 
-    Ok(delete_workflow_runs(
-        client,
-        headers,
-        repo,
-        all_runs_to_delete,
-    )?)
+    delete_workflow_runs(client, headers, repo, all_runs_to_delete)
 }
 
 fn delete_workflow_runs(
