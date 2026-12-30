@@ -1,10 +1,12 @@
 # Workflow Cleaner
 
-`workflow-cleaner` cleans up Github Actions workflow runs to preseve your privacy.
+`workflow-cleaner` cleans up Github Actions workflow runs to preseve your
+privacy.
 
 ## Installation
 
 To install Workflow Cleaner, you can run the following:
+
 ```shell
 cargo install --git https://github.com/conradkleinespel/workflow-cleaner
 ```
